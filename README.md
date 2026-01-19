@@ -30,8 +30,6 @@ doris-flight-sql/
 ### 第一步：部署 Doris 集群
 
 ```bash
-cd /data/tencent/bk-base/v4/queryengine/demo/doris-flight-sql
-
 # 给启动脚本添加执行权限
 chmod +x start.sh
 
@@ -65,7 +63,7 @@ docker exec -it doris-fe mysql -h127.0.0.1 -P9030 -uroot
 ### 第三步：运行 Rust Demo
 
 ```bash
-cd rust-demo
+cd rust-adbc-demo
 
 # 编译并运行
 cargo run
