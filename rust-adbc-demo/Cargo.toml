@@ -1,0 +1,27 @@
+[package]
+name = "doris-adbc-demo"
+version = "0.1.0"
+edition = "2021"
+description = "Demo: Connect to Apache Doris using ADBC Driver Manager"
+
+[workspace]
+
+[dependencies]
+# ADBC 官方 Rust 绑定 (使用与 adbc_driver_manager 兼容的 arrow 版本)
+adbc_core = "0.22"
+adbc_driver_manager = "0.22"
+
+# ADBC Flight SQL 驱动 (包含预编译的 .so)
+adbc-driver-flightsql = "0.1"
+
+# Arrow 相关 - 使用最新版本
+arrow = { version = "57", features = ["prettyprint", "chrono-tz"] }
+arrow-array = { version = "57", features = ["chrono-tz"] }
+arrow-schema = "57"
+
+# 错误处理
+anyhow = "1"
+
+# 日志
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
