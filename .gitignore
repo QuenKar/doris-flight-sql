@@ -1,0 +1,7 @@
+doris-be-data/
+doris-fe-data/
+.idea/
+.vscode/
+.DS_Store
+.env
+target/

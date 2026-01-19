@@ -1,0 +1,15 @@
+[project]
+name = "doris-flight-sql-demo"
+version = "0.1.0"
+description = "Doris Arrow Flight SQL ADBC Demo"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "adbc_driver_manager>=0.8.0",
+    "adbc_driver_flightsql>=0.8.0",
+    "pyarrow>=14.0.0",
+    "pandas>=1.5.0",
+]
+
+[project.scripts]
+test-adbc = "test_adbc:main"
